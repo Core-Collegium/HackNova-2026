@@ -11,8 +11,8 @@ Three business problems. Pick one, clone this repo, and build a working product.
 ## Quick start
 
 ```bash
-git clone <REPO_URL>
-cd <REPO_NAME>
+git clone https://github.com/Core-Collegium/HackNova-2026.git
+cd HackNova-2026
 ```
 
 1. Read the detailed statement for your track.
@@ -61,11 +61,14 @@ Every statement uses the same sections, so you can compare tracks quickly:
 
 ## Event details
 
-> Organisers: fill in this table before you publish the repo.
-
 | Item | Value |
 |------|-------|
-| Dates | TBD |
+| Dates | 12 December 2026 |
+| Venue | Sagar Institute of Research & Technology (SIRT), Bhopal |
+| Organised by | CSE Allied Branches, SIRT Bhopal |
+| Host | Core Collegium |
+| Collaborator | Knowvy Technologies |
+| Co-host | Code Crate |
 | Build time | TBD |
 | Team size | TBD |
 | Submission deadline | TBD |
