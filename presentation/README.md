@@ -2,6 +2,8 @@
 
 `HackNova-2026.pptx` — 18-slide kickoff and participant briefing deck.
 
+> The `.pptx` is **not committed** (see `.gitignore`). It is generated locally with the script below.
+
 ## Contents
 
 | Slides | Section |
