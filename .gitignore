@@ -17,6 +17,10 @@ build/
 .next/
 out/
 
+# Presentation binaries (keep generated decks local)
+*.pptx
+*.ppt
+
 # Editors and OS
 .vscode/
 .idea/

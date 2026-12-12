@@ -1,0 +1,17 @@
+{
+  "name": "HackNova 2026",
+  "colors": {
+    "dk1": "0B1026",
+    "lt1": "FFFFFF",
+    "dk2": "1B2444",
+    "lt2": "EEF2FF",
+    "accent1": "00C2A8",
+    "accent2": "4C6FFF",
+    "accent3": "FFB020",
+    "accent4": "FF5D8F",
+    "accent5": "8B5CF6",
+    "accent6": "DCE6FF",
+    "hlink": "4C6FFF",
+    "folHlink": "00C2A8"
+  }
+}
